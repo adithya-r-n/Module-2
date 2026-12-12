@@ -18,8 +18,10 @@ f = lambda a, b: a + b
 print(f(num1, num2))
 ```
 ## Output
+```
 Enter the first number: 12
 Enter the second number: 8
 20
+```
 ## Result
 Thus, the Python program to define a lambda function that takes two arguments and returns their sum was executed successfully.
