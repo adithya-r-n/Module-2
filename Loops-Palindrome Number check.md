@@ -31,7 +31,9 @@ else:
     print(f"{num} is not a palindrome number.")
 ```
 ## Output
+```
 Enter a number: 121
 121 is a palindrome number.
+```
 ## Result
 Thus, the Python program to check whether a given number is a palindrome using a while loop was executed successfully.
