@@ -21,8 +21,10 @@ num2 = int(input("Enter the second number: "))
 result(num1, num2)
 ```
 ## Output
+```
 Enter the first number: 10
 Enter the second number: 3
 1
+```
 ## Result
 Thus, the Python program to define a function that accepts two values and prints their modulo using the % operator was executed successfully.
