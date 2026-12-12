@@ -17,3 +17,4 @@ print(binary_val)
 ## Output
 0b10000
 ## Result
+Thus, the Python program to convert the number 16 into its binary representation using built-in functions was executed successfully.
